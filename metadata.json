@@ -1,0 +1,9 @@
+{
+  "name": "Zenitsu Ultimate V4",
+  "description": "God-speed AI Assistant capable of generating web apps, controlling virtual systems, and voice interaction using Zenitsu Live API.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": []
+}
